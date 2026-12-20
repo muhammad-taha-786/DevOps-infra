@@ -1,0 +1,12 @@
+region            = "ap-south-1"
+student           = "taha"
+project           = "hackathon-01"
+env               = "dev"
+devops_cidr       = "CHANGE_ME/32" # DevOps EC2 public IP, e.g. "13.233.1.2/32"
+key_name          = "taha-devops-key"
+app_instance_type = "t3.micro"
+backend_port      = 5000
+db_engine         = "mysql"
+db_port           = 3306
+db_name           = "appdb"
+db_username       = "dbadmin"
