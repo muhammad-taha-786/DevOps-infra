@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Creates the S3 bucket for Terraform remote state (CLI) and writes envs/dev/backend.hcl
 set -euo pipefail
-STUDENT="${STUDENT:-taha}"; PROJECT="${PROJECT:-hackathon-01}"; REGION="${AWS_REGION:-ap-south-1}"
+STUDENT="${STUDENT:-taha}"; PROJECT="${PROJECT:-hackathon-01}"; REGION="${AWS_REGION:-ap-southeast-2}"
 export AWS_DEFAULT_REGION="$REGION"
 ACCOUNT="$(aws sts get-caller-identity --query Account --output text)"
 BUCKET="${STUDENT}-${PROJECT}-tfstate-${ACCOUNT}"

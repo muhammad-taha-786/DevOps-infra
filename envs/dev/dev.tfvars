@@ -1,4 +1,4 @@
-region            = "ap-south-1"
+region            = "ap-southeast-2"
 student           = "taha"
 project           = "hackathon-01"
 env               = "dev"

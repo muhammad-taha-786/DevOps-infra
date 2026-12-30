@@ -4,7 +4,7 @@ set -euo pipefail
 
 STUDENT="${STUDENT:-taha}"
 PROJECT="${PROJECT:-hackathon-01}"
-REGION="${AWS_REGION:-ap-south-1}"
+REGION="${AWS_REGION:-ap-southeast-2}"
 INSTANCE_TYPE="${INSTANCE_TYPE:-t3.medium}"
 NAME="${STUDENT}-devops"
 KEY_NAME="${NAME}-key"
